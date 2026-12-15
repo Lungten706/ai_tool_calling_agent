@@ -1,0 +1,30 @@
+
+{
+    "products": [
+        {
+            "name": "Laptop",
+            "price": 65000,
+            "currency": "BTN"
+        },
+        {
+            "name": "Smartphone",
+            "price": 25000,
+            "currency": "BTN"
+        },
+        {
+            "name": "Headphones",
+            "price": 3500,
+            "currency": "BTN"
+        },
+        {
+            "name": "Keyboard",
+            "price": 1500,
+            "currency": "BTN"
+        },
+        {
+            "name": "Mouse",
+            "price": 800,
+            "currency": "BTN"
+        }
+    ]
+}
